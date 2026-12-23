@@ -46,6 +46,10 @@ npm run dev
 
 The development site is available at `http://localhost:3000`.
 
+## Deployment
+
+The project is configured for Vercel's Vite build, which publishes the `dist` directory. Vercel builds use root-relative asset URLs; the `/Portfolio/` base is retained for GitHub Pages deployments.
+
 ## Environment Variables
 
 Copy `.env.example` to `.env` and configure the values needed by the contact form:
